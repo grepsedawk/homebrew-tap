@@ -1,8 +1,8 @@
 class I3wmOsx < Formula
   desc "Tiling window manager for macOS that reads i3 config files"
   homepage "https://github.com/grepsedawk/i3wm-osx"
-  url "https://github.com/grepsedawk/i3wm-osx/releases/download/v0.5.1/i3wm-osx-0.5.1-arm64.tar.gz"
-  sha256 "4695b0950b472b80b83f9f2cfd2b10d908e239c132d6c3f20857ee742ad267ec"
+  url "https://github.com/grepsedawk/i3wm-osx/releases/download/v0.5.2/i3wm-osx-0.5.2-arm64.tar.gz"
+  sha256 "0ef8d18866e0e2bcbd4d71b77d7f5dd6258075325e8e6a6c4989bd3935aaf8f2"
   license "MIT"
 
   depends_on arch: :arm64
